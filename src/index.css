@@ -1,4 +1,3 @@
-
 .hole {
   background: url("/hole.png") no-repeat center/contain;
 }
@@ -7,3 +6,91 @@
   background-image: url("/mole.png");
 }
 
+.holes {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  grid-template-rows: repeat(3, 120px);
+  gap: 20px; /* space between holes */
+  justify-content: center;
+  width: 400px; /* optional */
+  margin: 0 auto; /* center the grid */
+}
+.hole {
+  width: 120px;
+  height: 120px;
+  background: url("/hole.png") no-repeat center;
+  background-size: contain;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mole img {
+  width: 90px;
+  height: 90px;
+  cursor: pointer;
+}
+.mole {
+  width: 120px;
+  height: 120px;
+  background: url("/hole.png") no-repeat center;
+  background-size: contain;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.score-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+.welcome {
+  text-align: center;
+  margin-top: 40px;
+}
+.score-list li {
+  background: #f0f0f0;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  font-size: 1rem;
+  width: fit-content;
+}
+.play-button {
+  background: #579fe395;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background 0.2s ease;
+}
+
+.play-button:hover {
+  background: #131413af;
+}
+
+.score {
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #000000;
+  background: #579fe395;
+  padding: 10px 20px;
+  border-radius: 8px;
+  display: inline-block;
+}
+.restart {
+  background: #579fe395;
+  color: rgb(0, 0, 0);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.6rem;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.restart:hover {
+  background: #131413af;
+}
